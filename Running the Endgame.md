@@ -1,1 +1,0 @@
-This page is under construction. It will soon fully describe the Sharpen's Endgame. Running the Endgame is inspired by [Visual Studio Code release "ritual" of the same name](https://github.com/Microsoft/vscode/wiki/Running-the-Endgame).
