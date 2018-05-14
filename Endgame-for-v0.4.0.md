@@ -1,4 +1,4 @@
-A big "Thanks!" to all the [Endgame](/Sharpen/wiki/Running-the-Endgame) runners of the [Sharpen v0.4.0](https://github.com/sharpenrocks/Sharpen/releases/tag/v0.4.0) :-) Your efforts in ensuring Sharpen's quality are presented below.
+A big "Thanks!" to all the [Endgame](/sharpenrocks/Sharpen/wiki/Running-the-Endgame) runners of the [Sharpen v0.4.0](https://github.com/sharpenrocks/Sharpen/releases/tag/v0.4.0) :-) Your efforts in ensuring Sharpen's quality are presented below.
 
 | Runner           | Visual Studio        | .NET Framework       | Sharpen's Smoke Tests | NHibernate | Own Project | Trying it out |
 | ---------------- | ---------------------------- | ----------------------------| --------------------- | ---------- | ----------- | ------------- |
