@@ -1,6 +1,6 @@
 A big "Thanks!" to all the [Endgame](/sharpenrocks/Sharpen/wiki/Running-the-Endgame) runners of the [Sharpen v0.4.0](/sharpenrocks/Sharpen/releases/tag/v0.4.0) :-) Your efforts in ensuring Sharpen's quality are presented below.
 
-| Runner           | Visual Studio        | .NET      | Smoke Tests | NHibernate | Own Project | Trying it out |
+| Runner           | Visual Studio        | .NET      | Smoke Tests | Hibernate | Own Project | Trying it out |
 | ---------------- | ---------------------------- | ----------------------------| --------------------- | ---------- | ----------- | ------------- |
 | [Andrej Matijević](https://twitter.com/andrej00004) | Community 2017 5.7.1+27703.2000 | 4.7.02556 | ✓ | ✓ | ✓ | ✓ |
 | Berislav Nižić   | Community 2017 15.4.1+27004.2005<br />Community 2017 15.4.3+27004.2008 | 4.7.02556 | ✓ | ✓ | ✓ | ✓ |
