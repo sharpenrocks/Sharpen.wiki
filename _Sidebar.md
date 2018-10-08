@@ -2,4 +2,5 @@
 [Running the Endgame](/sharpenrocks/Sharpen/wiki/Running-the-Endgame)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[Endgame for v0.4.0](/sharpenrocks/Sharpen/wiki/Endgame-for-v0.4.0)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[Endgame for v0.5.0](/sharpenrocks/Sharpen/wiki/Endgame-for-v0.5.0)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;[Endgame for v0.6.0](/sharpenrocks/Sharpen/wiki/Endgame-for-v0.6.0)
+&nbsp;&nbsp;&nbsp;&nbsp;[Endgame for v0.6.0](/sharpenrocks/Sharpen/wiki/Endgame-for-v0.6.0)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[Endgame for v0.6.1](/sharpenrocks/Sharpen/wiki/Endgame-for-v0.6.1)
