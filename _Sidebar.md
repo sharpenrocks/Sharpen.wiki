@@ -1,5 +1,8 @@
 [Home](/sharpenrocks/Sharpen/wiki/Home)<br/>
 [Why Sharpen?](/sharpenrocks/Sharpen/wiki/Why-Sharpen)<br/>
+Getting Started<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[Installing Sharpen](/sharpenrocks/Sharpen/wiki/Installing-Sharpen)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[Analyzing Code](/sharpenrocks/Sharpen/wiki/Analyzing-Code)<br/>
 [Running the Endgame](/sharpenrocks/Sharpen/wiki/Running-the-Endgame)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[Endgame for v0.4.0](/sharpenrocks/Sharpen/wiki/Endgame-for-v0.4.0)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[Endgame for v0.5.0](/sharpenrocks/Sharpen/wiki/Endgame-for-v0.5.0)<br/>
