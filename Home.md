@@ -4,4 +4,5 @@
 Getting Started<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[Installing Sharpen](/sharpenrocks/Sharpen/wiki/Installing-Sharpen)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[Analyzing Code](/sharpenrocks/Sharpen/wiki/Analyzing-Code)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[Inspecting Analysis Results](/sharpenrocks/Sharpen/wiki/Inspecting-Analysis-Results)<br/>
 [Running the Endgame](/sharpenrocks/Sharpen/wiki/Running-the-Endgame)
