@@ -8,4 +8,4 @@ For the past couple of years, I've been giving talks and workshops on new C# fea
 
 That's why I've started building Sharpen. To help developers efficiently learn and apply new C# features in their everyday coding. And to make my talks and workshops more tangible and more efficient.
 
-Sharpen is in a very early stage at the moment. But the feedback I got so far, and the number of downloads on the Visual Studio marketplace tell me that it starts to fulfill its intended purpose :-)
+Sharpen is in a very early stage at the moment. But the feedback I got so far, together with the number of downloads on the Visual Studio marketplace, tells me that it starts to fulfill its intended purpose :-)
