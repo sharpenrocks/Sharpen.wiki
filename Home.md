@@ -1,3 +1,4 @@
-Sharpen wiki just got created! Expect a lot of awesome content coming soon :-)
+## Contents
 
-Meanwhile, consider becoming a Runner and [Run the Endgame](/sharpenrocks/Sharpen/wiki/Running-the-Endgame) ;-)
+[Why Sharpen?](/sharpenrocks/Sharpen/wiki/Why-Sharpen)<br/>
+[Running the Endgame](/sharpenrocks/Sharpen/wiki/Running-the-Endgame)
