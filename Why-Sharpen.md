@@ -1,6 +1,6 @@
 Sharpen is a result of a strong personal belief and a personal need.
 
-I firmly believe that new C# features make our code and our coding better. Shorter, simpler, faster, more expressive, more readable, you name it. I believe developers should actively learn, understand and critically apply new C# features in their everyday work.
+I firmly believe that new C# features improve our code. They make it shorter, simpler, more expressive, more performant, and more readable. I believe developers should actively learn, understand and critically apply new C# features in their everyday work.
 
 I ❤ C#. I love the fact that it evolves and that it evolves quickly. But I keep seeing a problem this fast-paced evolution causes. Developers have difficulties catching up with new language features and concepts.
 
