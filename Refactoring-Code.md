@@ -1,4 +1,4 @@
-At the moment *Sharpen* does not have any refactorings implemented. Refactorings are planned and will be implemented soon.
+At the moment *Sharpen* does not have any refactorings implemented. Refactorings are planned and will be implemented in the upcoming versions.
 
 Meanwhile, for some of the suggestions, you can use built-in Visual Studio refactorings. To see if such refactorings exist, go to the part of the code the suggestion is pointing on, and look for the options given by the Visual Studio Bulb. It might be that suggested refactoring is one of them.
 
