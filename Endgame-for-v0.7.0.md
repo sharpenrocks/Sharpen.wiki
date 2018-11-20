@@ -2,5 +2,6 @@ A big "Thanks!" to all the [Endgame](/sharpenrocks/Sharpen/wiki/Running-the-Endg
 
 | Runner           | Visual Studio        | .NET      | Smoke Tests | Hibernate | Own Project | Trying it out |
 | ---------------- | ---------------------------- | ----------------------------| --------------------- | ---------- | ----------- | ------------- |
-| [Lučano Žganec](https://github.com/lzganec) | Professional 2017 15.8.5+28010.2036 | 4.7.02556 |  |  | ✓ | ✓ |
 | Berislav Nižić   | Community 2017 15.7.2+27703.2018 | 4.7.03056 | ✓ | ✓ | ✓ | ✓ |
+| [Hrvoje Hudoletnjak](https://twitter.com/hhrvoje) | Enterprise 2017 15.8.9+28010.2050 | 4.7.03190 |  |  | ✓ | ✓ |
+| [Lučano Žganec](https://github.com/lzganec) | Professional 2017 15.8.5+28010.2036 | 4.7.02556 |  |  | ✓ | ✓ |
