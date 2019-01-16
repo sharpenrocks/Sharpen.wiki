@@ -10,7 +10,10 @@ For each suggestion, you have to provide the corresponding [smoke tests](https:/
 ### Performance
 In case of real-life, large solutions, the code that implements a single analysis can be called tens of thousands of times, basically once per each C# code file in the solution. Therefore we consider each suggestion implementation to be on a hot path and demand high-performance implementation.
 
-In particular, when implementing suggestions, avoid creating unnecessary objects, especially arrays (lists, strings, ...).
+In particular, when implementing suggestions:
+
+- avoid creating unnecessary objects, especially arrays (lists, strings, ...).
+- prefer `node.IsKind(SyntaxKind.XYZ)` over `node is XYZSyntax`.
 
 ### Structure
 Ideally, whenever possible, all suggestion implementations should follow the same structure. They should be implemented as LINQ queries that filter out possible result candidates. The filters should go from less time and resource consuming toward more time and resource consuming.
@@ -28,4 +31,6 @@ A suggestion implementation should ideally look like this:
 
 For typical examples, see [BaseUseOutVariables.cs](https://github.com/sharpenrocks/Sharpen/blob/8881cbbd78e71df5cd05e20641c7cedf17c8f9f4/src/Sharpen.Engine/SharpenSuggestions/CSharp70/OutVariables/BaseUseOutVariables.cs#L55) or [BaseUseExpressionBodyForGetOnlyMembers.cs](https://github.com/sharpenrocks/Sharpen/blob/8881cbbd78e71df5cd05e20641c7cedf17c8f9f4/src/Sharpen.Engine/SharpenSuggestions/CSharp60/ExpressionBodiedMembers/BaseUseExpressionBodyForGetOnlyMembers.cs#L21).
 
-For slicing down the logic, use local functions instead of private methods. E.g. the `SomeCondition()` and the `SomeOtherCondition()` methods in the above example are local functions within the `Analyze()` method.
+Here are some additional conventions to be followed:
+
+- For slicing down the logic, use local functions instead of private methods. E.g. the `SomeCondition()` and the `SomeOtherCondition()` methods in the above example are local functions within the `Analyze()` method.
