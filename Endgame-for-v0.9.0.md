@@ -4,4 +4,5 @@ A big "Thanks!" to all the [Endgame](/sharpenrocks/Sharpen/wiki/Running-the-Endg
 | ---------------- | ---------------------------- | ----------------------------| --------------------- | ---------- | ----------- | ------------- |
 | Andrej Matijević | Professional 2017 15.9.11+28307.586<br/>Professional 2019 16.0.3+28803.352 | 4.7.03056 | ✓ | ✓ | ✓ |  |
 | Berislav Nižić   | Community 2019 16.1.3+29009.5 | 4.7.03056 | ✓ | ✓ | ✓ |  |
-| Robert Kurtanjek   | Community 2019 16.0.3+28803.352 | 4.7.03190 | ✓ | ✓ | ✓ | ✓ |
+| Rajiv Kumar Chaudhary | Professional 2017 15.9.5+28307.280 | 4.7.02556 |  |  | ✓ |  |
+| Robert Kurtanjek | Community 2019 16.0.3+28803.352 | 4.7.03190 | ✓ | ✓ | ✓ | ✓ |
